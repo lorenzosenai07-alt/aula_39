@@ -1,0 +1,33 @@
+/* 3 cores principais: marrom café, creme e caramelo */
+:root {
+  --cafe: #4a2c1a;
+  --creme: #f6efe6;
+  --caramelo: #d98a2b;
+  --caramelo-escuro: #b8721d;
+}
+body { background: var(--creme); color: var(--cafe); }
+h1, h2, h3, .logo { font-family: Georgia, "Times New Roman", serif; }
+.logo { font-weight: 700; font-size: 1.5rem; }
+.logo span { color: var(--caramelo); }
+
+.bg-cafe { background: var(--cafe) !important; }
+.bg-caramelo { background: var(--caramelo) !important; }
+.navbar .nav-link.active { color: var(--caramelo); }
+
+.btn-caramelo { background: var(--caramelo); border-color: var(--caramelo); color: var(--cafe); font-weight: 700; }
+.btn-caramelo:hover, .btn-caramelo:focus { background: var(--caramelo-escuro); border-color: var(--caramelo-escuro); color: #fff; }
+.badge-torra { background: var(--cafe); }
+.link-voltar { color: var(--caramelo-escuro); font-weight: 600; text-decoration: none; }
+
+.menu-carrinho { min-width: 300px; }
+
+.foto { display: grid; place-items: center; height: 160px; font-size: 4.5rem; text-decoration: none; }
+.foto-grande { height: 380px; font-size: 10rem; border-radius: 18px; }
+
+.slide { height: 300px; display: flex; align-items: center; padding: 0 12%; color: #fff; border-radius: 14px; }
+.slide-1 { background: linear-gradient(135deg, var(--cafe), #7a4a2b); }
+.slide-2 { background: linear-gradient(135deg, var(--caramelo-escuro), var(--cafe)); }
+.slide-3 { background: linear-gradient(135deg, #6b3f22, var(--caramelo)); }
+.slide h2 { font-size: clamp(1.5rem, 4vw, 2.5rem); }
+
+.accordion-button:not(.collapsed) { background: #efe2d0; color: var(--cafe); }
